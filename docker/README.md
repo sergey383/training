@@ -4,6 +4,10 @@
 print("Hello World")
 ```
 
+```javascript
+console.log("Hello World");
+```
+
 ```
 https://docs.docker.com/desktop/install/windows-install/
 ```
