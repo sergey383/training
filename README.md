@@ -2,7 +2,7 @@
 
 ## Environment
 Minikube.
-![image](https://github.com/nshhARCHIVE/training/blob/main/img/mini.jpg)
+![image](https://github.com/sergey383/training/blob/main/img/mini.jpg)
 
 
 ## Candidate Solution 1: Image Vulnerability Reduction
